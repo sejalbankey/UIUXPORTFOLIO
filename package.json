@@ -1,0 +1,12 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website of Sejal Bankey, UI/UX design student. Static site, no build step.",
+  "private": true,
+  "author": "Sejal Bankey <sjlban2000@gmail.com>",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000",
+    "preview": "python3 -m http.server 3000",
+    "set-url": "bash tools/set-url.sh"
+  }
+}
