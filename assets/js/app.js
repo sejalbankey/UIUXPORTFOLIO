@@ -1079,9 +1079,9 @@ function mountVUI(){
   {letter:'T',label:'WhatsApp',icon:SVGI.whatsapp,link:'WhatsApp'},
   {letter:'A',label:'Send me an email',href:'mailto:'+EMAIL,icon:SVGI.mail},
   {letter:'C',label:'About me',href:'#about',sec:'about',icon:SVGI.user},
-  {letter:'T',label:'Resume',href:'#resume',sec:'resume',icon:SVGI.file}].filter(function(it){return !it.link||LINKS[it.link]}).map(function(it,i,arr){
-   if(it.link){it.href=LINKS[it.link];it.external=true}
-   it.letter=(arr.length===7?'CONTACT':'HELLO'.slice(0,arr.length))[i]||it.letter;
+  {letter:'T',label:'Resume',href:'#resume',sec:'resume',icon:SVGI.file}].map(function(it,i){
+   if(it.link&&LINKS[it.link]){it.href=LINKS[it.link];it.external=true}
+   it.letter='CONTACT'[i];
    return it})})
 }
 function wire(){
